@@ -47,4 +47,4 @@ K-Means Clustering with 5 clusters.
 Successfully grouped customers based on their purchasing behaviour and identified useful customer segments for business analysis.
 
 ## Author
-Abiyoganathan
+Abinaya Sri Y S
